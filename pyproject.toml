@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "athlete-radar"
+version = "0.1.0"
+description = "Athletes from Wikidata (CC0) with clean fact sheets, and the athletes trending on Google right now."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Axel Sports AI", email = "hello@tennisai.net" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["wikidata", "sports", "athletes", "google-trends", "open-data", "sports-analytics", "seo"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+athlete-radar = "athlete_radar.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AxelSportsAI/athlete-radar"
+"Axel Sports AI" = "https://axelai.net"
+
+[tool.setuptools]
+packages = ["athlete_radar"]
