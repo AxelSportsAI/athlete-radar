@@ -9,7 +9,7 @@ description = "Athletes from Wikidata (CC0) with clean fact sheets, and the athl
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Axel Sports AI", email = "hello@tennisai.net" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["wikidata", "sports", "athletes", "google-trends", "open-data", "sports-analytics", "seo"]
 classifiers = [
